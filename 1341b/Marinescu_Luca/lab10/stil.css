@@ -1,0 +1,60 @@
+body {
+    background-color: #f0f4f8;
+    font-family: Verdana, Geneva, sans-serif;
+    color: #1f2933;
+    margin: 25px;
+}
+
+h1 {
+    color: #102a43;
+}
+
+a {
+    color: #0b69a3;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 14px;
+    background-color: #ffffff;
+}
+
+th, td {
+    border: 1px solid #bcccdc;
+    padding: 7px 12px;
+}
+
+th {
+    background-color: #102a43;
+    color: #f0f4f8;
+}
+
+tr:nth-child(even) {
+    background-color: #e6eef6;
+}
+
+input {
+    padding: 6px 8px;
+    border: 1px solid #9fb3c8;
+    border-radius: 4px;
+    margin-right: 5px;
+}
+
+button {
+    background-color: #243b53;
+    color: #ffffff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0b69a3;
+}
+
+#mesajEroare {
+    color: #c5221f;
+    font-size: 14px;
+    margin-top: 6px;
+}
